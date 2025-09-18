@@ -1,0 +1,26 @@
+ul{
+   /* text-decoration: none; */
+list-style-type: none;
+margin: 0px;
+padding: 0px;
+position:fized;
+overflow: auto;
+}
+
+li a{
+   display: block; 
+   text-decoration: none;
+   color: black;
+   padding:8px 16px;
+   background-color: violet;
+   /* width:200px; */
+   /* height:300px */
+}
+li a:hover{
+   background-color: blue;
+   color: white;
+}
+li a:hover:not(.active){
+   background-color: greenyellow;
+   color: white;
+}

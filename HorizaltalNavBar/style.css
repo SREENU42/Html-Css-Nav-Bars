@@ -1,0 +1,22 @@
+ul{
+    list-style-type:none;
+    margin: 0px;
+    padding:0px;
+    overflow: hidden;
+    background-color: #f1f1f1;
+}
+li{
+    float:left;
+    
+    
+}
+li a{
+    display:block;
+    text-decoration: none;
+    padding: 14px 16px;
+
+}
+a:hover:not(.active){
+    background-color:aqua;
+    color:greenyellow;
+}
